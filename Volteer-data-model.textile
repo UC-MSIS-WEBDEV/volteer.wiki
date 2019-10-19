@@ -30,7 +30,6 @@ h1. Participant
 | Public Note | string (500) | |
 | Participant Code | string (50) | Required, System Generated |
 | Status | string (10) | Required, one of (Attending, Tentative, NotAttending) |
-| Response Date | datetime | Required, System Generated |
 | Created Date | datetime | Required, system generated |
 | Modified Date | datetime | Required, system generated |
 | Deleted Date | datetime | system generated |
