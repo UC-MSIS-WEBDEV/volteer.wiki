@@ -1,18 +1,38 @@
 h1. Event
 
 |_. Name |_. Data Type |_. Notes |
-| Event Code | string (6) | Unique, used as part of the URL |
+| Event Code | string (10) | Unique, system generated used as part of the URL |
 | Event Date | datetime | Required |
 | Title | string (120) | Required |
 | Description | string (500) | Required |
+| Incentive | string (500) | Optional |
+| Required Participants | int | Required |
 | Organizer Email | string (120) | Required |
+| Organizer Validated | bool | Required |
+| Organizer Code | string (50) | System generated |
 | Event Address 1 | string (200) | |
 | Event City | string (200) | |
 | Event State | string (200) | |
 | Event Postal Code | string (200) | |
 | Event Latitude | string (200) | |
 | Event Longitude | string (200) | |
-| Created Date | datetime | system tracked |
-| Modified Date | datetime | system tracked |
+| Created Date | datetime | Required, system generated |
+| Modified Date | datetime | Required, system generated |
+| Deleted Date | datetime | system generated |
+
+h1. Participant
+
+|_. Name |_. Data Type |_. Notes |
+| Event Code | string (10) | Foreign Key to Event |
+| Name | string (120) | Required |
+| Email | string (120) | Required |
+| Private Note | string (500) | |
+| Public Note | string (500) | |
+| Participant Code | string (50) | Required, System Generated |
+| Status | string (10) | Required, one of (Attending, Tentative, NotAttending) |
+| Response Date | datetime | Required, System Generated |
+| Created Date | datetime | Required, system generated |
+| Modified Date | datetime | Required, system generated |
+| Deleted Date | datetime | system generated |
 
 
