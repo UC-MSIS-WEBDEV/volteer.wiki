@@ -19,13 +19,13 @@ The target audience for this application is small informal groups and clubs. E.g
 * Explore Azure functions to support API's
 * Leverage third-party API's to 
 
-# Use Cases
-
-## Actors
+# Actors
 
 1. Organizer - the user that creates and manages the event
 2. Potential Participant - organizers share the event with potential participants
 2. Participant - person who has entered their information and indication a level of participation
+
+# Use Cases
 
 ## Event Management
 
