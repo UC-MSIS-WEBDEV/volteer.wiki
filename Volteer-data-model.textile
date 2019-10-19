@@ -34,4 +34,12 @@ h1. Participant
 | Modified Date | datetime | Required, system generated |
 | Deleted Date | datetime | system generated |
 
+h1. Notification
+
+|_. Name |_. Data Type |_. Notes |
+| Event Code | string (10) | Foreign Key to Event |
+| Message | string (500) | Required |
+| Created Date | datetime | Required, System Generated |
+| Send Date | datetime | Required, System Generated |
+
 
