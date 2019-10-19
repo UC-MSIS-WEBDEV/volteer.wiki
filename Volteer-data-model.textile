@@ -6,4 +6,13 @@ h1. Event
 | Title | string (120) | Required |
 | Description | string (500) | Required |
 | Organizer Email | string (120) | Required |
+| Event Address 1 | string (200) | |
+| Event City | string (200) | |
+| Event State | string (200) | |
+| Event Postal Code | string (200) | |
+| Event Latitude | string (200) | |
+| Event Longitude | string (200) | |
+| Created Date | datetime | system tracked |
+| Modified Date | datetime | system tracked |
+
 
