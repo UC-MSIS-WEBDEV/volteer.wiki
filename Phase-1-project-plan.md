@@ -29,9 +29,10 @@ The target audience for this application is small informal groups and clubs. E.g
 
 ## Event Management
 
-1. User can create an event
-2. User can edit an event
-3. User can delete an event
+1. Organizers can create an event
+2. Organizers can edit an event
+3. Organizers can delete an event
+4. Organizers can send notifications related to the event
 
 ## Participation Engagement
 
