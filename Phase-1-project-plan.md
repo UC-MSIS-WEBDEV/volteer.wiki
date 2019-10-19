@@ -50,3 +50,6 @@ The target audience for this application is small informal groups and clubs. E.g
 2. **Participant Signup** Participant will receive an email notification after sign-up. The email will include a link to the event information and an "admin" link to allow them to change their settings or remove themselves from the application.
 3. Lookup, upon entering their information a user will receive an email notification including all upcoming events they are participating in and events from the past 30 days that have been completed.
 4. **Significant Event Change**. Upon a significant event change (e.g. event place or time) by the organizer the participants will receive a notification of the change of event details.
+
+## Model
+[Volteer Data Model](Volteer-data-model)
