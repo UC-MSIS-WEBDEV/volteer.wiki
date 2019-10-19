@@ -1,6 +1,6 @@
 h1. Event
 
-| Name | Data Type | Notes |
+|_. Name |_. Data Type |_. Notes |
 | Event Code | string (6) | Unique, used as part of the URL |
 | Event Date | datetime | Required |
 | Title | string (120) | Required |
