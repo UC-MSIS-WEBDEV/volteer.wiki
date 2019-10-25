@@ -17,7 +17,7 @@ The target audience for this application is small informal groups and clubs. E.g
 * Interactions with back-end services using JSON web services only
 * Use dotnet core for back-end services.
 * Explore Azure functions to support API's
-* Leverage third-party API's to 
+* Leverage third-party API's to provide address lookup, and mapping
 
 # Actors
 
