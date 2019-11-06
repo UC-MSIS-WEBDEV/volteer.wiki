@@ -1,7 +1,7 @@
 # Story
 
-AS an organizer who has created a new event and received the welcome email
-I WANT TO click the *confirmation* url to confirm the event
+AS an organizer who has created a new event and received the welcome email  
+I WANT TO click the *confirmation* url to confirm the event  
 SO THAT the event will be viewable to people the organizer shares the link with
 
 # URL Format
