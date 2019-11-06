@@ -1,7 +1,7 @@
 # Story
 
-AS an organizer
-I WANT To be able create events
+AS an organizer  
+I WANT To be able create events  
 SO THAT I can share the events with my contacts
 
 # Screens
