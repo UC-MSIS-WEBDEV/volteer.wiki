@@ -4,8 +4,6 @@ AS an organizer
 I WANT To be able create events  
 SO THAT I can share the events with my contacts
 
-# Dependencies: UC1
-
 # Screens
 
 ## Single Page form that collects the following information
