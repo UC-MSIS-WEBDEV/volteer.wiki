@@ -4,6 +4,9 @@ AS an organizer
 I WANT To be able create events  
 SO THAT I can share the events with my contacts
 
+# URL Format
+`https://[host]/events/create` 
+
 # Screens
 
 ## Single Page form that collects the following information
@@ -25,6 +28,9 @@ SO THAT I can share the events with my contacts
 3. Create a confirmation token
 4. Store the event in the data store for future retrieval
 5. Send the organizer an *event created* email
+
+# Backend API 
+[POST] `https://[api_host]/api/events/create` 
 
 # Email Communication
 
