@@ -8,7 +8,7 @@ SO THAT the event will be viewable to people the organizer shares the link with
 `https://[host]/events/[event_code]/confirm/[confirmation_code]` 
 
 # Dependencies
-(UC1)[UC1:-Create-an-Event]
+[UC1](UC1:-Create-an-Event)
 
 # Screen
 IF the event is in the past or the event code or confirmation token is incorrect then display this message to the user.
