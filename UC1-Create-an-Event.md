@@ -30,7 +30,7 @@ SO THAT I can share the events with my contacts
 5. Send the organizer an *event created* email
 
 # Backend API 
-[POST] `https://[api_host]/api/events/create` 
+[POST] `https://[api_host]/api/createEvent` 
 
 # Email Communication
 
