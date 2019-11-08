@@ -1,7 +1,7 @@
 # Story
 
-AS potential participant
-I WANT TO view the event details 
+AS potential participant  
+I WANT TO view the event details  
 SO THAT I can decide if I want to participate
 
 # URL Format
