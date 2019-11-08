@@ -9,7 +9,7 @@ SO THAT I can decide if I want to participate
 `https://[host]/e/[event_code]`
 
 # Dependencies
-[UC1](UC1-Create-an-Event), [UC1](UC2-Confirm-the-Event)
+[UC1](UC1-Create-an-Event), [UC2](UC2-Confirm-the-Event)
 
 # Screen
 IF the event is in the past or the event code or confirmation token is incorrect then display this message to the user.
