@@ -47,7 +47,7 @@ Next Steps:
 
 1. Confirm your Event
 Please click the following URL to confirm your event
-`https://[host]/events/[event_code]/confirm/[confirmation_code]` 
+`https://[host]/confirmEvent?event=[event_code]&confirm=[confirmation_code]` 
 
 2. Share your Event
 Use this link to share your event with your contacts
@@ -55,5 +55,5 @@ Use this link to share your event with your contacts
 
 3. Administer your Event
 *Do Not Share This Link*. The link below is just for you and allows you to administer your event.
-Administration Link: `https://[host]/events/[event_code]/admin/[admin_code]` 
+Administration Link: `https://[host]/editEvent?event=[event_code]&adminCode=[admin_code]` 
 ```
