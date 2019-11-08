@@ -5,7 +5,7 @@ I WANT TO click the *confirmation* url to confirm the event
 SO THAT the event will be viewable to people the organizer shares the link with
 
 # URL Format
-`https://[host]/events/[event_code]/confirm/[confirmation_code]` 
+`https://[host]/confirmEvent?event=[event_code]&confirm=[confirmation_code]` 
 
 # Dependencies
 [UC1](UC1-Create-an-Event)
