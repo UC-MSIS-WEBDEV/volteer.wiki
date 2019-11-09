@@ -53,5 +53,5 @@ Display the following information about the event in a visually please way
 
 # Mockups
 ![Desktop View](https://raw.githubusercontent.com/UC-MSIS-WEBDEV/volteer/master/Mockups/View%20Event%20-%20Desktop.png)
-[Mobile View](https://raw.githubusercontent.com/UC-MSIS-WEBDEV/volteer/master/Mockups/View%20Event%20-%20Mobile.png)
+![Mobile View](https://raw.githubusercontent.com/UC-MSIS-WEBDEV/volteer/master/Mockups/View%20Event%20-%20Mobile.png)
 
