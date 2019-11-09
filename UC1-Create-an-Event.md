@@ -57,3 +57,9 @@ Use this link to share your event with your contacts
 *Do Not Share This Link*. The link below is just for you and allows you to administer your event.
 Administration Link: `https://[host]/editEvent?event=[event_code]&adminCode=[admin_code]` 
 ```
+
+# Mockup
+
+![Desktop Mockup](https://github.com/UC-MSIS-WEBDEV/volteer/blob/master/Mockups/Create%20Event%20-%20Desktop.png?raw=true)
+
+![Mobile Mockup](https://raw.githubusercontent.com/UC-MSIS-WEBDEV/volteer/master/Mockups/Create%20Event%20-%20Mobile.png?raw=true)
