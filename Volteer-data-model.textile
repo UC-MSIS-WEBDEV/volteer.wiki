@@ -38,6 +38,8 @@ h1. Notification
 
 |_. Name |_. Data Type |_. Notes |
 | Event Code | string (10) | Foreign Key to Event |
+| Recipient | string (50) | Email Address |
+| Format | string (10) | Currently will be 'email' could be sms in future |
 | Message | string (500) | Required |
 | Created Date | datetime | Required, System Generated |
 | Send Date | datetime | Required, System Generated |
