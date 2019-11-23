@@ -8,3 +8,19 @@ SO THAT I can get a list of the events I am organizing or participating in
 
 * Recent events: past 30 days
 * Upcoming events: next 90 days 
+
+## Email content
+
+```
+
+To: email
+subject: Your Upcoming Volteer Events
+
+* 12/14: UC Bearcats Volunteer Fundraiser
+http://volteer.com/events/<eventCode>
+
+* 12/16: UC Bearcats Volunteer Dinner
+http://volteer.com/events/<eventCode>
+
+
+```
