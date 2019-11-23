@@ -56,6 +56,10 @@ Use this link to share your event with your contacts
 3. Administer your Event
 *Do Not Share This Link*. The link below is just for you and allows you to administer your event.
 Administration Link: `https://[host]/editEvent?event=[event_code]&adminCode=[admin_code]` 
+
+4. Delete your Event
+*Do Not Share This Link*. The link below is just for you and allows you to delete your event.
+Delete Event Link: https://[host]/cancelEvent?event=[event_code]&adminCode=[admin_code]
 ```
 
 # Mockup
