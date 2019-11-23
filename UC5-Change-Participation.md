@@ -1,5 +1,5 @@
 # Story
-AS an participant
+AS an participant  
 I WANT To be able edit my participation in an event  
 SO THAT I can provide the most correct information about my participation with the organizer    
 
